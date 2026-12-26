@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Influtics is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://www.influtics.com/
+Influtics provides a platform for tracking, analyzing, and optimizing influencer marketing campaigns across multiple social media platforms. Marketers can ingest video data, retrieve performance analytics, and automate reporting via a REST API and an MCP server. The service offers integrations with popular tools and LLMs, transparent pricing plans, and a developer portal with full API documentation.
+
+**Areas:** Influencer Marketing · Campaign Tracking · Analytics · UGC · Marketing Agencies · API · Integrations
+
+## Influtics on APIs.io
+
+Everything profiled for Influtics is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/influtics-com/](https://apis.io/providers/influtics-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Influtics API](https://apis.io/apis/influtics-com/influtics-api/) — Influtics provides a REST API for tracking influencer campaigns, retrieving analytics, and managing videos across social platforms.
+- [Influtics API](https://apis.io/apis/influtics-com/influtics-com-api/) — Influtics API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-25); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Influtics Com Webhooks](https://apis.io/asyncapis/influtics-com/influtics-com-webhooks/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [GetV1TrendsSearchResponse](https://apis.io/schemas/influtics-com/influtics-com-get-v1-trends-search-response/)
+- [GetV1VideosById77168374Dd2C496AB1Ae3D4944F48CcbResponse](https://apis.io/schemas/influtics-com/influtics-com-get-v1-videos-by-id77168374-dd2-c496-ab1-ae3-d4944-f48-ccb-response/)
+- [GetV1VideosStatsResponse](https://apis.io/schemas/influtics-com/influtics-com-get-v1-videos-stats-response/)
+- [PostV1VideosTrackRequest](https://apis.io/schemas/influtics-com/influtics-com-post-v1-videos-track-request/)
+- [PostV1VideosTrackResponse](https://apis.io/schemas/influtics-com/influtics-com-post-v1-videos-track-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Influtics Com Context](https://apis.io/jsonld/influtics-com/influtics-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Influtics API Rules](https://apis.io/rules/influtics-com/influtics-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Influtics Authentication](https://apis.io/security/influtics-com/influtics-com-authentication/)
+- [Influtics Domain Security](https://apis.io/security/influtics-com/influtics-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Influtics Plans Pricing](https://apis.io/plans/influtics-com/influtics-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.influtics.com/)
+- [Documentation](https://docs.influtics.com/)
+- [API reference](https://docs.influtics.com/api-reference/)
+- [Pricing](https://influtics.com/plans)
+- [Support](https://www.influtics.com/help)
+- [Terms of service](https://www.influtics.com/terms)
+- [Privacy policy](https://www.influtics.com/privacy)
+- [GitHub](https://github.com/Influtics)
+
+## API Evangelist rating
+
+**Kin Score 52.6** — developing · rubric 0.43.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 39.5 |
+| Access clarity | 48.5 |
+
+**Agent readiness 23.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/influtics-com/](https://apis.io/providers/influtics-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Influtics: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/influtics-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
